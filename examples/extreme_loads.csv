@@ -1,0 +1,21 @@
+component,load_case,load,safety_factor
+Tower base fore-aft,Extreme turbulence,73852,1.35
+Tower base fore-aft,Parked in a storm,79451,1.35
+Tower base fore-aft,Extreme gust with grid loss,77513,1.1
+Tower base fore-aft,Emergency stop,56894,1.35
+Tower top tilt,Extreme turbulence,9512,1.35
+Tower top tilt,Parked in a storm,8780,1.35
+Tower top tilt,Extreme gust with grid loss,9417,1.1
+Tower top tilt,Emergency stop,7869,1.35
+Blade root flapwise,Extreme turbulence,11860,1.35
+Blade root flapwise,Parked in a storm,10851,1.35
+Blade root flapwise,Extreme gust with grid loss,13103,1.1
+Blade root flapwise,Emergency stop,9963,1.35
+Blade root edgewise,Extreme turbulence,7462,1.35
+Blade root edgewise,Parked in a storm,6928,1.35
+Blade root edgewise,Extreme gust with grid loss,8278,1.1
+Blade root edgewise,Emergency stop,6478,1.35
+Main shaft torque,Extreme turbulence,5046,1.35
+Main shaft torque,Parked in a storm,4559,1.35
+Main shaft torque,Extreme gust with grid loss,5337,1.1
+Main shaft torque,Emergency stop,4096,1.35

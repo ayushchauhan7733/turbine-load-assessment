@@ -1,0 +1,6 @@
+component,design_extreme,design_fatigue,sn_slope
+Tower base fore-aft,120000,24000,4
+Tower top tilt,14000,4300,4
+Blade root flapwise,18500,8600,10
+Blade root edgewise,12800,8900,10
+Main shaft torque,7800,1250,6
